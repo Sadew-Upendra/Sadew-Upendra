@@ -132,7 +132,7 @@ I'm a **BSc (Hons) Computer Science undergraduate** at the **University of Kelan
 -->
 
 ## 📊 Ecosystem Metrics
-
+<!--
 <p align="center">
   <img src="./assets/github-activity.svg" alt="GitHub Activity" width="100%" />
 </p>
@@ -140,7 +140,7 @@ I'm a **BSc (Hons) Computer Science undergraduate** at the **University of Kelan
 <p align="center">
   <img src="./assets/top-languages.svg" alt="Top Languages" width="100%" />
 </p>
-
+-->
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Sadew-Upendra&show_icons=true&theme=react&hide_border=true&border_radius=12&count_private=true" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sadew-Upendra&layout=compact&theme=react&hide_border=true&border_radius=12&langs_count=8" />
